@@ -41,6 +41,12 @@
             <scope>test</scope>
         </dependency>
 
+        <!-- Actuator (bắt buộc để bật tracing auto config) -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-actuator</artifactId>
+        </dependency>
+
         <!-- Logging JSON -->
         <dependency>
             <groupId>net.logstash.logback</groupId>
